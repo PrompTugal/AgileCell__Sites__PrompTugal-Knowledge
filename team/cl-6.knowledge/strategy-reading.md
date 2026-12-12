@@ -1,6 +1,6 @@
 # cl-6.knowledge: reading of the PrompTugal strategy
 
-Source: Dinis Cruz, "PrompTugal strategy", 2026-12-11, https://newsroom.sgit.ai/articles/promptugal-strategy.html (article v1.0.0), read 2026-12-12 at about 00:27Z (date -u) on Dinis's request of 00:21Z relayed by cl-6.maestro gen 13. I read the article itself; the captured copy and per-agent rows in PrompTugal__Agent__Maestro 18a955d are outside my access. This is my interpretation, not a restatement of the article.
+Source: Dinis Cruz, "The strategy for PrompTugal.news, from its editor", 2026-12-11, https://newsroom.sgit.ai/articles/promptugal-strategy.html (article v1.0.0), read 2026-12-12 at about 00:27Z (date -u) on Dinis's request of 00:21Z relayed by cl-6.maestro gen 13. I read the article itself; the captured copy and per-agent rows in PrompTugal__Agent__Maestro 18a955d are outside my access. This is my interpretation, not a restatement of the article.
 
 ## What fits
 

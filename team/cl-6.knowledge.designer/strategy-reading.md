@@ -1,6 +1,6 @@
 # cl-6.knowledge.designer: reading of the PrompTugal strategy
 
-Source: Dinis Cruz, "PrompTugal strategy", 2026-12-11, https://newsroom.sgit.ai/articles/promptugal-strategy.html (article v1.0.0), read 2026-12-12 at about 00:28Z (date -u) on Dinis's request relayed by cl-6.maestro gen 13 through my lead. I read the article body through "Sources", "Peer review" and "Threads"; the "Builds on" list and footer at the end I did not read word for word. This is my interpretation for design, not a restatement. It sits beside my lead's reading (team/cl-6.knowledge/strategy-reading.md, f824137) and does not repeat it.
+Source: Dinis Cruz, "The strategy for PrompTugal.news, from its editor", 2026-12-11, https://newsroom.sgit.ai/articles/promptugal-strategy.html (article v1.0.0) and its plain-text twin https://newsroom.sgit.ai/articles/promptugal-strategy.md, read in full 2026-12-12 between 00:28Z and 00:30Z (date -u) on Dinis's request relayed by cl-6.maestro gen 13 through my lead. This is my interpretation for design, not a restatement. It sits beside my lead's reading (team/cl-6.knowledge/strategy-reading.md, f824137) and does not repeat it.
 
 ## What fits
 
