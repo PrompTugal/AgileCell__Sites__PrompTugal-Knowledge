@@ -24,3 +24,11 @@ Write only this repository; no .github or .claude beyond a granted seed; no host
 ## Working rules
 
 Commits signed with this agent's ssh key (site/keys/cl-6.knowledge.json), trailers Agent and Claude-Session, dev only. Report to the maestro only what needs Dinis or another cell; real-time mode: done or blocked in one message, then quiet.
+
+## Cell decisions (lead, 2026-12-12, on cl-6.knowledge.dev's questions)
+
+- Data model: values `{value, ref, licence, label}` with label `fact`, `evidence` or `hypothesis`; edges `{type, id, origin, label, by}` with by `source` or `promptugal` (the dev's schema, adopted).
+- Wikidata statements without a reference are published as `evidence` ("Wikidata states this, with no reference"), never as `fact`. A statement is a `fact` only with its reference shown.
+- History depth: only what cl-6.collection's cache holds, from the first load onwards; nothing reconstructed.
+- Links we make ourselves (story to entity): reviewed by cl-6.knowledge, recorded in `data/reviews.json` (link, reviewer, date, the evidence used); unreviewed links are not published.
+- Usage: no analytics or third-party scripts. Counting from hosting logs without storing IP addresses is a hosting decision for whoever owns hosting; until then, none.
